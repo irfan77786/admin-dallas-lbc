@@ -203,7 +203,7 @@
         <div class="col-12 mb-4">
             <div class="card">
                 <div class="card-header d-flex justify-content-between align-items-center">
-                    <h3 class="mb-0">Recent Reservations (Latest 10)</h3>
+                    <h3 class="mb-0">Recent Reservations (Latest 10)test</h3>
                     <a href="{{ route('bookings.index') }}" class="btn btn-sm btn-outline-primary">See All</a>
                 </div>
                 <div class="card-body">
